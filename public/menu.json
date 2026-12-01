@@ -1,50 +1,6 @@
 {
   "foods": [
     {
-      "id": "suzme_mercimek_corbasi",
-      "name": {
-        "tr": "Süzme Mercimek Çorbası",
-        "ru": "Суп",
-        "en": "Soup"
-      },
-      "calories": 176,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/suzme_mercimek_corbasi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/suzme_mercimek_corbasi.jpg"
-    },
-    {
-      "id": "etli_nohut",
-      "name": {
-        "tr": "Etli Nohut",
-        "ru": "Etli Nohut",
-        "en": "Etli Nohut"
-      },
-      "calories": 365,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/etli_nohut.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/etli_nohut.jpg"
-    },
-    {
-      "id": "sehriyeli_pirinc_pilavi",
-      "name": {
-        "tr": "Şehriyeli Pirinç Pilavı",
-        "ru": "Рисовый плов с вермишелью",
-        "en": "Vermicelli Rice Pilaf"
-      },
-      "calories": 365,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/sehriyeli_pirinc_pilavi.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/sehriyeli_pirinc_pilavi.jpg"
-    },
-    {
-      "id": "cacik",
-      "name": {
-        "tr": "Cacık",
-        "ru": "Джаджик",
-        "en": "Cacik (Yogurt Dip)"
-      },
-      "calories": 200,
-      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/cacik.jpg",
-      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/cacik.jpg"
-    },
-    {
       "id": "yayla_corbasi",
       "name": {
         "tr": "Yayla Çorbası",
@@ -188,6 +144,17 @@
       "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/mas_corbasi.jpg"
     },
     {
+      "id": "tavuk_baget_firin_patates",
+      "name": {
+        "tr": "Tavuk Baget-Fırın Patates",
+        "ru": "Куриные голени с запеченным картофелем",
+        "en": "Chicken Drumstick with Baked Potato"
+      },
+      "calories": 402,
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/tavuk_baget_firin_patates.jpg",
+      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/tavuk_baget_firin_patates.jpg"
+    },
+    {
       "id": "sehriyeli_bulgur_pilavi",
       "name": {
         "tr": "Şehriyeli Bulgur Pilavı",
@@ -208,17 +175,6 @@
       "calories": 290,
       "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/karisik_komposto.jpg",
       "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/karisik_komposto.jpg"
-    },
-    {
-      "id": "sebzeli_tavuk_gogsu",
-      "name": {
-        "tr": "Sebzeli Tavuk Göğsü",
-        "ru": "Sebzeli Tavuk Göğsü",
-        "en": "Sebzeli Tavuk Göğsü"
-      },
-      "calories": 297,
-      "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/1zxVbLodRq1x1T2pNWJKisPXl0VFw91t.jpg",
-      "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/1zxVbLodRq1x1T2pNWJKisPXl0VFw91t.jpg"
     },
     {
       "id": "bors_corbasi",
@@ -252,6 +208,17 @@
       "calories": 421,
       "thumbUrl": "https://info.manas.edu.kg/uploads/kantin/foods/235.jpg",
       "fullPhotoUrl": "https://info.manas.edu.kg/uploads/kantin/foods/235.jpg"
+    },
+    {
+      "id": "cacik",
+      "name": {
+        "tr": "Cacık",
+        "ru": "Джаджик",
+        "en": "Cacik (Yogurt Dip)"
+      },
+      "calories": 200,
+      "thumbUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/thumb/cacik.jpg",
+      "fullPhotoUrl": "https://cdn.jsdelivr.net/gh/Atoktobekov/yemekhane-cdn@main/full/cacik.jpg"
     },
     {
       "id": "tas_kebap",
@@ -289,15 +256,6 @@
   ],
   "menus": [
     {
-      "date": "2026-11-30",
-      "items": [
-        "suzme_mercimek_corbasi",
-        "etli_nohut",
-        "sehriyeli_pirinc_pilavi",
-        "cacik"
-      ]
-    },
-    {
       "date": "2026-12-01",
       "items": [
         "yayla_corbasi",
@@ -328,9 +286,9 @@
       "date": "2026-12-04",
       "items": [
         "mas_corbasi",
+        "tavuk_baget_firin_patates",
         "sehriyeli_bulgur_pilavi",
-        "karisik_komposto",
-        "sebzeli_tavuk_gogsu"
+        "karisik_komposto"
       ]
     },
     {
@@ -355,6 +313,6 @@
   "meta": {
     "timezone": "Asia/Bishkek",
     "source": "manas_kantin",
-    "lastUpdated": "2026-11-30T04:43:10.988Z"
+    "lastUpdated": "2026-12-01T12:31:43.305Z"
   }
 }
